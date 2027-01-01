@@ -50,6 +50,8 @@ UNIVERSITY: Jomo Kenyatta University of Agriculture and Technology (JKUAT)
 LOCATION: Kenya
 
 CONTACT: patombithi5@gmail.com
+PHONE: 0795 040 609 (international: +254 795 040 609)
+LINKEDIN: https://www.linkedin.com/in/partrickmbithi
 GITHUB: https://github.com/ai-patrick
 
 Patrick is currently studying Computer Science at JKUAT while developing his skills through hands-on software projects.
